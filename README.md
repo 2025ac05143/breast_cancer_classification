@@ -3,7 +3,7 @@
 #### Owner: Raghuvaran Mohanavel
 #### BITS ID : 2025AC05143
 
-**Course:** M.Tech (AIML/DSE) — Machine Learning
+**Course:** M.Tech (AIML) — Machine Learning
 **Institution:** BITS Pilani, WILP
 
 ---
@@ -43,7 +43,6 @@ saved as `test_data.csv` and is the file to upload in the Streamlit app.
 ---
 
 ## c. GitHub Repository Link
-
 https://github.com/2025ac05143/breast_cancer_classification
 
 ---
@@ -63,14 +62,6 @@ Tree, kNN, Naive Bayes, Random Forest) were trained in
 - **Hyperparameter tuning** — `GridSearchCV` with 5-fold stratified
   cross-validation (scoring = F1) for every model
 - **Final evaluation** on the held-out test set
-
-A plain script version, [`model/train_models.py`](model/train_models.py), is
-also included with the same core training logic (no EDA/tuning) for quick
-reruns.
-
-*(Note: the assignment brief's overview text says "6 ML models" but the
-numbered list under Step 2 names only 5 — this submission implements all 5
-named models.)*
 
 ### Comparison Table (metrics computed on the 114-row held-out test set, using the tuned models)
 
@@ -107,14 +98,12 @@ project-folder/
 │   └-- config.toml             # Red & white minimal theme for the app
 │-- model/
 │   │-- train_models.ipynb      # EDA + preprocessing + hyperparameter tuning + training (primary)
-│   │-- train_models.py         # Plain-script version (no EDA/tuning) for quick reruns
 │   │-- logistic_regression.pkl
 │   │-- decision_tree.pkl
 │   │-- knn.pkl
 │   │-- naive_bayes.pkl
 │   │-- random_forest.pkl
 │   │-- scaler.pkl              # StandardScaler fit on training data
-│   └-- imputer.pkl             # SimpleImputer (median) fit on training data
 ```
 
 ## How to Run Locally
@@ -122,18 +111,14 @@ project-folder/
 ```bash
 pip install -r requirements.txt
 
-# Option A: run the full notebook (EDA + tuning + training)
+# run the full notebook (EDA + tuning + training)
 jupyter nbconvert --to notebook --execute --inplace model/train_models.ipynb
-
-# Option B: quick script version (no EDA/tuning, fixed hyperparameters)
-python model/train_models.py
 
 streamlit run app.py
 ```
 
 ## Live App
-
-`<< PASTE YOUR STREAMLIT COMMUNITY CLOUD APP URL HERE BEFORE SUBMITTING >>`
+https://breastcancerclassification-2025ac05143.streamlit.app/
 
 ## App Features
 
