@@ -56,8 +56,7 @@ Tree, kNN, Naive Bayes, Random Forest) were trained in
 - **Data loading** from `sklearn.datasets.load_breast_cancer`
 - **EDA** — class distribution, `.describe()` summary, missing-value check,
   IQR-based outlier detection with boxplots, and a feature correlation heatmap
-- **Preprocessing** — median imputation (safety net; no missing values exist
-  in this dataset), `StandardScaler` feature scaling, 80/20 stratified
+- **Preprocessing** — `StandardScaler` feature scaling, 80/20 stratified
   train/test split
 - **Hyperparameter tuning** — `GridSearchCV` with 5-fold stratified
   cross-validation (scoring = F1) for every model
